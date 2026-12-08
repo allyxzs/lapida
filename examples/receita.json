@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "steps": [
+    {"op": "trim", "column": "item"},
+    {"op": "fill", "column": "sku", "value": "SEM-SKU"},
+    {"op": "drop_duplicates"}
+  ]
+}

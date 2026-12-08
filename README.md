@@ -57,8 +57,8 @@ O arquivo [`examples/receita.json`](examples/receita.json) demonstra o formato:
 {
   "version": 1,
   "steps": [
-    { "op": "trim", "column": "nome" },
-    { "op": "fill", "column": "email", "value": "não informado" },
+    { "op": "trim", "column": "item" },
+    { "op": "fill", "column": "sku", "value": "SEM-SKU" },
     { "op": "drop_duplicates" }
   ]
 }
